@@ -1,0 +1,50 @@
+{
+  "name": "@breakreach/linkedin-mcp",
+  "version": "0.1.0",
+  "description": "LinkedIn MCP server: post, schedule, attach images, video or a PDF carousel, read post metrics, from Claude, ChatGPT or Cursor.",
+  "keywords": [
+    "linkedin mcp",
+    "linkedin mcp server",
+    "mcp server",
+    "model context protocol",
+    "linkedin api",
+    "post to linkedin",
+    "schedule linkedin posts",
+    "claude",
+    "chatgpt",
+    "cursor"
+  ],
+  "homepage": "https://github.com/Breakreach/linkedin-mcp",
+  "bugs": "https://github.com/Breakreach/linkedin-mcp/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Breakreach/linkedin-mcp.git"
+  },
+  "license": "MIT",
+  "author": "Breakreach (https://www.breakreach.com)",
+  "type": "module",
+  "bin": {
+    "linkedin-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "smoke": "node scripts/smoke.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
