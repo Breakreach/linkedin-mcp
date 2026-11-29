@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.breakreach/linkedin-mcp",
+  "name": "com.breakreach/linkedin-mcp",
   "title": "LinkedIn MCP Server",
   "description": "LinkedIn MCP server: post, schedule, attach images, video or a PDF carousel, read post metrics, from Claude, ChatGPT or Cursor.",
   "version": "0.1.0",

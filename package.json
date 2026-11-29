@@ -34,6 +34,7 @@
   "publishConfig": {
     "access": "public"
   },
+  "mcpName": "com.breakreach/linkedin-mcp",
   "engines": {
     "node": ">=20"
   },
