@@ -5,7 +5,7 @@ import type { Config } from "./types.js";
 export const CONFIG: Config = {
   network: "linkedin",
   label: "LinkedIn",
-  version: "0.1.0",
+  version: "0.1.1",
   caps: {
     contentHint: "The post text, as it should appear on LinkedIn. Reserved characters are escaped before it is sent.",
     mediaHint: "Images, one video, or a PDF of 2 to 20 pages for a document carousel.",

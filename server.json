@@ -3,7 +3,7 @@
   "name": "com.breakreach/linkedin-mcp",
   "title": "LinkedIn MCP Server",
   "description": "LinkedIn MCP server: post and schedule text, images, video or a PDF carousel, read metrics.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/Breakreach/linkedin-mcp",
   "repository": {
     "url": "https://github.com/Breakreach/linkedin-mcp",
@@ -22,7 +22,7 @@
     {
       "registryType": "npm",
       "identifier": "@breakreach/linkedin-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },

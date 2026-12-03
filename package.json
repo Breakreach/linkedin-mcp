@@ -1,6 +1,6 @@
 {
   "name": "@breakreach/linkedin-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "LinkedIn MCP server: post, schedule, attach images, video or a PDF carousel, read post metrics, from Claude, ChatGPT or Cursor.",
   "keywords": [
     "linkedin mcp",
